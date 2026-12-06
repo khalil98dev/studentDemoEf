@@ -1,0 +1,15 @@
+C:\khalil.Dev\Private\efcore\StudentApp.BLL\bin\Debug\net10.0\StudentApp.BLL.deps.json
+C:\khalil.Dev\Private\efcore\StudentApp.BLL\bin\Debug\net10.0\StudentApp.BLL.dll
+C:\khalil.Dev\Private\efcore\StudentApp.BLL\bin\Debug\net10.0\StudentApp.BLL.pdb
+C:\khalil.Dev\Private\efcore\StudentApp.BLL\bin\Debug\net10.0\StudentApp.DAL.dll
+C:\khalil.Dev\Private\efcore\StudentApp.BLL\bin\Debug\net10.0\StudentApp.DAL.pdb
+C:\khalil.Dev\Private\efcore\StudentApp.BLL\obj\Debug\net10.0\StudentApp.BLL.csproj.AssemblyReference.cache
+C:\khalil.Dev\Private\efcore\StudentApp.BLL\obj\Debug\net10.0\StudentApp.BLL.GeneratedMSBuildEditorConfig.editorconfig
+C:\khalil.Dev\Private\efcore\StudentApp.BLL\obj\Debug\net10.0\StudentApp.BLL.AssemblyInfoInputs.cache
+C:\khalil.Dev\Private\efcore\StudentApp.BLL\obj\Debug\net10.0\StudentApp.BLL.AssemblyInfo.cs
+C:\khalil.Dev\Private\efcore\StudentApp.BLL\obj\Debug\net10.0\StudentApp.BLL.csproj.CoreCompileInputs.cache
+C:\khalil.Dev\Private\efcore\StudentApp.BLL\obj\Debug\net10.0\StudentA.9C115784.Up2Date
+C:\khalil.Dev\Private\efcore\StudentApp.BLL\obj\Debug\net10.0\StudentApp.BLL.dll
+C:\khalil.Dev\Private\efcore\StudentApp.BLL\obj\Debug\net10.0\refint\StudentApp.BLL.dll
+C:\khalil.Dev\Private\efcore\StudentApp.BLL\obj\Debug\net10.0\StudentApp.BLL.pdb
+C:\khalil.Dev\Private\efcore\StudentApp.BLL\obj\Debug\net10.0\ref\StudentApp.BLL.dll

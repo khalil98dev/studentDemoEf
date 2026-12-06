@@ -1,0 +1,161 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\khalil.Dev\\Private\\efcore\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A93FBD82-7E38-4342-A8F8-55EA6277B055}|StudentApp.BLL\\StudentApp.BLL.csproj|c:\\khalil.dev\\private\\efcore\\studentapp.bll\\studentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A93FBD82-7E38-4342-A8F8-55EA6277B055}|StudentApp.BLL\\StudentApp.BLL.csproj|solutionrelative:studentapp.bll\\studentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{279B1537-7CBF-4B80-803F-D1A21997AB8A}|StudentApp.DAL\\StudentApp.DAL.csproj|c:\\khalil.dev\\private\\efcore\\studentapp.dal\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{279B1537-7CBF-4B80-803F-D1A21997AB8A}|StudentApp.DAL\\StudentApp.DAL.csproj|solutionrelative:studentapp.dal\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F1D221F-3E56-4C91-9969-8B90F7342A8D}|StudentApp.UI\\StudentApp.UI.csproj|c:\\khalil.dev\\private\\efcore\\studentapp.ui\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F1D221F-3E56-4C91-9969-8B90F7342A8D}|StudentApp.UI\\StudentApp.UI.csproj|solutionrelative:studentapp.ui\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{279B1537-7CBF-4B80-803F-D1A21997AB8A}|StudentApp.DAL\\StudentApp.DAL.csproj|c:\\khalil.dev\\private\\efcore\\studentapp.dal\\studentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{279B1537-7CBF-4B80-803F-D1A21997AB8A}|StudentApp.DAL\\StudentApp.DAL.csproj|solutionrelative:studentapp.dal\\studentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{279B1537-7CBF-4B80-803F-D1A21997AB8A}|StudentApp.DAL\\StudentApp.DAL.csproj|c:\\khalil.dev\\private\\efcore\\studentapp.dal\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{279B1537-7CBF-4B80-803F-D1A21997AB8A}|StudentApp.DAL\\StudentApp.DAL.csproj|solutionrelative:studentapp.dal\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\khalil.Dev\\Private\\efcore\\StudentApp.UI\\Program.cs",
+              "RelativeDocumentMoniker": "StudentApp.UI\\Program.cs",
+              "ToolTip": "C:\\khalil.Dev\\Private\\efcore\\StudentApp.UI\\Program.cs",
+              "RelativeToolTip": "StudentApp.UI\\Program.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAgwB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T10:16:54.59Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StudentService.cs",
+              "DocumentMoniker": "C:\\khalil.Dev\\Private\\efcore\\StudentApp.BLL\\StudentService.cs",
+              "RelativeDocumentMoniker": "StudentApp.BLL\\StudentService.cs",
+              "ToolTip": "C:\\khalil.Dev\\Private\\efcore\\StudentApp.BLL\\StudentService.cs",
+              "RelativeToolTip": "StudentApp.BLL\\StudentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T10:16:41.061Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "StudentRepository.cs",
+              "DocumentMoniker": "C:\\khalil.Dev\\Private\\efcore\\StudentApp.DAL\\StudentRepository.cs",
+              "RelativeDocumentMoniker": "StudentApp.DAL\\StudentRepository.cs",
+              "ToolTip": "C:\\khalil.Dev\\Private\\efcore\\StudentApp.DAL\\StudentRepository.cs",
+              "RelativeToolTip": "StudentApp.DAL\\StudentRepository.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwAwAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T10:16:27.154Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\khalil.Dev\\Private\\efcore\\StudentApp.DAL\\Student.cs",
+              "RelativeDocumentMoniker": "StudentApp.DAL\\Student.cs",
+              "ToolTip": "C:\\khalil.Dev\\Private\\efcore\\StudentApp.DAL\\Student.cs",
+              "RelativeToolTip": "StudentApp.DAL\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T10:16:16.295Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\khalil.Dev\\Private\\efcore\\StudentApp.DAL\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "StudentApp.DAL\\AppDbContext.cs",
+              "ToolTip": "C:\\khalil.Dev\\Private\\efcore\\StudentApp.DAL\\AppDbContext.cs",
+              "RelativeToolTip": "StudentApp.DAL\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T10:15:55.454Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 80,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 80,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 80,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
